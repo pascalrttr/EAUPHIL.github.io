@@ -30,5 +30,6 @@
     <podcast:episode>2</podcast:episode>
     <enclosure url="https://eauphil.com/live-rampe/02-monstrea.mp3" length="9219600" type="audio/mpeg"/>
   </item>
+  <podcast:publisher><podcast:remoteItem medium="publisher" feedGuid="a2cbcf36-ddcb-5d44-98dd-648711e1c9a6" feedUrl="https://eauphil.com/artist-eauphil/feed.xml"/></podcast:publisher>
 </channel>
 </rss>
