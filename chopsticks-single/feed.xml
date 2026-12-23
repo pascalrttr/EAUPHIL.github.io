@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+  <title>Chopsticks Single</title>
+  <itunes:author>Eauphil</itunes:author>
+  <description>Chopsticks Single von Eauphil</description>
+  <link>https://eauphil.com/chopsticks-single/</link>
+  <atom:link href="https://eauphil.com/chopsticks-single/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>de</language>
+  <generator>Musiktunnel Album-Packer</generator>
+  <itunes:image href="https://eauphil.com/chopsticks-single/cover-e6decced.jpg"/>
+  <image><url>https://eauphil.com/chopsticks-single/cover-e6decced.jpg</url><title>Chopsticks Single</title><link>https://eauphil.com/chopsticks-single/</link></image>
+  <podcast:guid>4b328b11-00a9-5d1e-85dc-c207350864f3</podcast:guid>
+  <podcast:medium>music</podcast:medium>
+  <item>
+    <title>Chopsticks</title>
+    <guid isPermaLink="false">4b328b11-00a9-5d1e-85dc-c207350864f3/01-chopsticks.mp3</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+    <itunes:duration>250</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <podcast:episode>1</podcast:episode>
+    <enclosure url="https://eauphil.com/chopsticks-single/01-chopsticks.mp3" length="10606481" type="audio/mpeg"/>
+  </item>
+</channel>
+</rss>
