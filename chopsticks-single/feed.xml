@@ -12,6 +12,7 @@
   <image><url>https://eauphil.com/chopsticks-single/cover-e6decced.jpg</url><title>Chopsticks Single</title><link>https://eauphil.com/chopsticks-single/</link></image>
   <podcast:guid>4b328b11-00a9-5d1e-85dc-c207350864f3</podcast:guid>
   <podcast:medium>music</podcast:medium>
+  <podcast:publisher><podcast:remoteItem medium="publisher" feedGuid="a2cbcf36-ddcb-5d44-98dd-648711e1c9a6" feedUrl="https://eauphil.com/artist-eauphil/feed.xml"/></podcast:publisher>
   <item>
     <title>Chopsticks</title>
     <guid isPermaLink="false">4b328b11-00a9-5d1e-85dc-c207350864f3/01-chopsticks.mp3</guid>
@@ -21,6 +22,5 @@
     <podcast:episode>1</podcast:episode>
     <enclosure url="https://eauphil.com/chopsticks-single/01-chopsticks.mp3" length="10606481" type="audio/mpeg"/>
   </item>
-  <podcast:publisher><podcast:remoteItem medium="publisher" feedGuid="a2cbcf36-ddcb-5d44-98dd-648711e1c9a6" feedUrl="https://eauphil.com/artist-eauphil/feed.xml"/></podcast:publisher>
 </channel>
 </rss>
