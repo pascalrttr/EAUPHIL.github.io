@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+  <title>DTJ Live @ Huehnerstall</title>
+  <itunes:author>Eauphil</itunes:author>
+  <description>DTJ Live @ Huehnerstall von Eauphil</description>
+  <link>https://eauphil.com/dtj-live-huehnerstall/</link>
+  <atom:link href="https://eauphil.com/dtj-live-huehnerstall/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>de</language>
+  <generator>Musiktunnel Album-Packer</generator>
+  <itunes:image href="https://eauphil.com/dtj-live-huehnerstall/cover-6316f1cb.jpg"/>
+  <image><url>https://eauphil.com/dtj-live-huehnerstall/cover-6316f1cb.jpg</url><title>DTJ Live @ Huehnerstall</title><link>https://eauphil.com/dtj-live-huehnerstall/</link></image>
+  <podcast:guid>f048f338-0039-5185-98ad-dcd63c3bd7dd</podcast:guid>
+  <podcast:medium>music</podcast:medium>
+  <item>
+    <title>DTJ</title>
+    <guid isPermaLink="false">f048f338-0039-5185-98ad-dcd63c3bd7dd/01-dtj.mp3</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+    <itunes:duration>280</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <podcast:episode>1</podcast:episode>
+    <enclosure url="https://eauphil.com/dtj-live-huehnerstall/01-dtj.mp3" length="5207300" type="audio/mpeg"/>
+  </item>
+</channel>
+</rss>
