@@ -11,8 +11,8 @@
   <itunes:image href="https://eauphil.com/artist-eauphil/foto-b5f21df3.jpg"/>
   <podcast:guid>a2cbcf36-ddcb-5d44-98dd-648711e1c9a6</podcast:guid>
   <podcast:medium>publisher</podcast:medium>
-  <podcast:remoteItem medium="music" feedGuid="4b328b11-00a9-5d1e-85dc-c207350864f3" feedUrl="https://eauphil.com/chopsticks-single/feed.xml"/>
   <podcast:remoteItem medium="music" feedGuid="f048f338-0039-5185-98ad-dcd63c3bd7dd" feedUrl="https://eauphil.com/dtj-live-huehnerstall/feed.xml"/>
+  <podcast:remoteItem medium="music" feedGuid="4b328b11-00a9-5d1e-85dc-c207350864f3" feedUrl="https://eauphil.com/chopsticks-single/feed.xml"/>
   <podcast:remoteItem medium="music" feedGuid="30474015-e405-55e2-8131-81c86d6b9e2d" feedUrl="https://eauphil.com/live-rampe/feed.xml"/>
 </channel>
 </rss>

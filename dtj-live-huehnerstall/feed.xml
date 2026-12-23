@@ -12,6 +12,7 @@
   <image><url>https://eauphil.com/dtj-live-huehnerstall/cover-6316f1cb.jpg</url><title>DTJ Live @ Huehnerstall</title><link>https://eauphil.com/dtj-live-huehnerstall/</link></image>
   <podcast:guid>f048f338-0039-5185-98ad-dcd63c3bd7dd</podcast:guid>
   <podcast:medium>music</podcast:medium>
+  <podcast:publisher><podcast:remoteItem medium="publisher" feedGuid="a2cbcf36-ddcb-5d44-98dd-648711e1c9a6" feedUrl="https://eauphil.com/artist-eauphil/feed.xml"/></podcast:publisher>
   <item>
     <title>DTJ</title>
     <guid isPermaLink="false">f048f338-0039-5185-98ad-dcd63c3bd7dd/01-dtj.mp3</guid>
@@ -21,6 +22,5 @@
     <podcast:episode>1</podcast:episode>
     <enclosure url="https://eauphil.com/dtj-live-huehnerstall/01-dtj.mp3" length="5207300" type="audio/mpeg"/>
   </item>
-  <podcast:publisher><podcast:remoteItem medium="publisher" feedGuid="a2cbcf36-ddcb-5d44-98dd-648711e1c9a6" feedUrl="https://eauphil.com/artist-eauphil/feed.xml"/></podcast:publisher>
 </channel>
 </rss>
