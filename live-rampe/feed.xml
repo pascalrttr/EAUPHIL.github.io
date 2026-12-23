@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+  <title>Live @ Rampe</title>
+  <itunes:author>Eauphil</itunes:author>
+  <description>Live @ Rampe von Eauphil</description>
+  <link>https://eauphil.com/live-rampe/</link>
+  <atom:link href="https://eauphil.com/live-rampe/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>de</language>
+  <generator>Musiktunnel Album-Packer</generator>
+  <itunes:image href="https://eauphil.com/live-rampe/cover-177d01ba.jpg"/>
+  <image><url>https://eauphil.com/live-rampe/cover-177d01ba.jpg</url><title>Live @ Rampe</title><link>https://eauphil.com/live-rampe/</link></image>
+  <podcast:guid>30474015-e405-55e2-8131-81c86d6b9e2d</podcast:guid>
+  <podcast:medium>music</podcast:medium>
+  <item>
+    <title>Asqc</title>
+    <guid isPermaLink="false">30474015-e405-55e2-8131-81c86d6b9e2d/01-asqc.mp3</guid>
+    <pubDate>Thu, 01 Jan 2026 12:00:00 GMT</pubDate>
+    <itunes:duration>438</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <podcast:episode>1</podcast:episode>
+    <enclosure url="https://eauphil.com/live-rampe/01-asqc.mp3" length="8514284" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>Monstrea</title>
+    <guid isPermaLink="false">30474015-e405-55e2-8131-81c86d6b9e2d/02-monstrea.mp3</guid>
+    <pubDate>Thu, 01 Jan 2026 12:01:00 GMT</pubDate>
+    <itunes:duration>530</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+    <podcast:episode>2</podcast:episode>
+    <enclosure url="https://eauphil.com/live-rampe/02-monstrea.mp3" length="9219600" type="audio/mpeg"/>
+  </item>
+</channel>
+</rss>
